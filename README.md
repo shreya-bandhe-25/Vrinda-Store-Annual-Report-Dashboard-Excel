@@ -1,7 +1,6 @@
 # 📊 Vrinda Store Annual Sales Analysis 2022 | Excel Dashboard
 
-# 1. Dataset Used
-- <a href = "https://github.com/shreya-bandhe-25/Vrinda-Store-Annual-Report-Dashboard-Excel/blob/main/Vrinda%20Store%20Data%20Analysis.xlsx">Dataset View</a>
+# 1. Project Title
 
 Vrinda Store Annual Sales Analysis 2022 using Microsoft Excel
 
@@ -19,7 +18,7 @@ The objective was to transform raw sales data into meaningful insights through a
 
 # 4. Dataset
 
-Dataset: Vrinda Store Annual Sales Data – 2022
+- <a href = "https://github.com/shreya-bandhe-25/Vrinda-Store-Annual-Report-Dashboard-Excel/blob/main/Vrinda%20Store%20Data%20Analysis.xlsx">Dataset View</a>
 
 The dataset contains retail transaction information used to analyse:
 
@@ -137,6 +136,9 @@ Maharashtra emerged as the highest-performing state based on sales revenue.
 
 The final output is an interactive Excel dashboard titled Vrinda Store Annual Report 2022.
 
+ <img alt="Screenshot 2026-12-13 123613" src="https://github.com/user-attachments/assets/0246e1af-2703-4590-a6b0-8ca222c88a07" />
+
+
 The dashboard includes six major visualisation sections:
 
 💠 Orders vs Sales – Monthly sales and order comparison.
@@ -162,6 +164,9 @@ The dashboard includes slicers for:
 💠 Product Category
 
 These filters allow users to explore different dimensions of sales performance interactively.
+
+💡 Looking for a custom dashboard? Let's connect! 👩🏻‍💻📈
+- <a href="https://github.com/shreya-bandhe-25/Vrinda-Store-Annual-Report-Dashboard-Excel/blob/main/Vrinda%20Store%20Data%20Analysis.xlsx">Dashboard View</a>
 
 # 9. How to Run This Project
 
