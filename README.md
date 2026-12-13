@@ -1,6 +1,7 @@
 # 📊 Vrinda Store Annual Sales Analysis 2022 | Excel Dashboard
 
-# 1. Project Title
+# 1. Dataset Used
+- <a href = "https://github.com/shreya-bandhe-25/Vrinda-Store-Annual-Report-Dashboard-Excel/blob/main/Vrinda%20Store%20Data%20Analysis.xlsx">Dataset View</a>
 
 Vrinda Store Annual Sales Analysis 2022 using Microsoft Excel
 
